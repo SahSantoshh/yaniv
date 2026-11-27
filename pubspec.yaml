@@ -43,6 +43,7 @@ dependencies:
   mobile_scanner: ^7.5.0
   permission_handler: ^13.0.2
   url_launcher: ^6.3.3
+  material_ui: ^1.11.1
 
 # url_launcher_ios 6.4.2 omits CocoaPods sources. See docs/ios-spm.md.
 dependency_overrides:
@@ -66,8 +67,8 @@ dev_dependencies:
 # The following section is specific to Flutter packages.
 flutter:
   config:
-    # firebase_core and several plugins lack iOS SPM; keep CocoaPods for this app.
-    enable-swift-package-manager: false
+    # iOS plugins are Swift packages. Flutter 3.50 links Crashlytics to firebase_core.
+    enable-swift-package-manager: true
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
